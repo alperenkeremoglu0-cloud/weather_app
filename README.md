@@ -1,5 +1,11 @@
 # 🌤️ Hava Durumu Uygulaması
 
+> 🇬🇧 **English summary:** A Flutter weather app built from scratch while learning mobile development. It shows live weather from
+> the OpenWeatherMap API by city search or GPS location, with 5-day and hourly forecasts, favorite cities, search history with
+> suggestions, humidity / wind / feels-like details, weather-based colors and icons, and dark mode. The API key is kept out of
+> the code with `flutter_dotenv`. Tested as a release build on a real Android device.
+> **Tech:** Flutter · Dart · OpenWeatherMap API · Geolocator · Shared Preferences
+
 Flutter ile geliştirilmiş, gerçek zamanlı verilerle çalışan bir hava durumu uygulaması. Bu proje, mobil uygulama geliştirmeyi öğrenirken sıfırdan inşa edildi.
 
 ## ✨ Özellikler
